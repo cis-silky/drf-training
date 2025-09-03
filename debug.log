@@ -1,0 +1,71 @@
+INFO 2025-09-02 13:45:08,357 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:45:09,759 autoreload /home/cis/Desktop/python/rest/authentication/myproject/myproject/settings.py changed, reloading.
+INFO 2025-09-02 13:45:10,318 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:45:18,956 autoreload /home/cis/Desktop/python/rest/authentication/myproject/myproject/settings.py changed, reloading.
+INFO 2025-09-02 13:45:19,512 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:46:38,701 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:46:39,299 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:49:11,068 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-02 13:49:11,684 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:49:13,114 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-02 13:49:13,643 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:49:20,218 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-02 13:49:20,765 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:49:28,357 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:49:28,939 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:49:33,464 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-02 13:49:34,009 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:50:27,078 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:50:27,645 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:50:47,682 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:50:48,252 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:50:50,686 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:50:51,268 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:50:58,860 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:50:59,464 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:51:03,963 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:51:04,529 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:51:16,231 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:51:16,821 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:51:35,793 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:51:36,392 autoreload Watching for file changes with StatReloader
+WARNING 2025-09-02 13:51:58,537 log Bad Request: /api/register/
+WARNING 2025-09-02 13:51:58,539 basehttp "POST /api/register/ HTTP/1.1" 400 50
+INFO 2025-09-02 13:52:07,033 serializers New user created: amishi, Email: amishi@mailinator.com, Phone: +911234567899
+INFO 2025-09-02 13:52:07,034 basehttp "POST /api/register/ HTTP/1.1" 201 77
+INFO 2025-09-02 13:59:16,711 autoreload /home/cis/Desktop/python/rest/authentication/myproject/myproject/settings.py changed, reloading.
+INFO 2025-09-02 13:59:17,281 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:59:18,696 autoreload /home/cis/Desktop/python/rest/authentication/myproject/myproject/settings.py changed, reloading.
+INFO 2025-09-02 13:59:19,250 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:59:20,655 autoreload /home/cis/Desktop/python/rest/authentication/myproject/myproject/settings.py changed, reloading.
+INFO 2025-09-02 13:59:21,256 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:00:56,774 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:00:57,347 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:01:09,920 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:01:10,515 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:01:11,998 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:01:12,562 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:01:24,271 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:01:24,837 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:01:28,308 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:01:28,921 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:01:47,293 basehttp "POST /api/login/ HTTP/1.1" 200 489
+INFO 2025-09-02 14:02:02,625 basehttp "GET /api/tasks/ HTTP/1.1" 200 52
+INFO 2025-09-02 14:02:13,994 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:02:14,624 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:02:16,956 basehttp "GET /api/tasks/ HTTP/1.1" 200 52
+INFO 2025-09-02 14:03:53,608 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:03:54,181 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:03:56,104 basehttp "GET /api/tasks/ HTTP/1.1" 200 52
+INFO 2025-09-02 14:04:15,381 basehttp "POST /api/login/ HTTP/1.1" 200 489
+INFO 2025-09-02 14:05:59,505 views New task created.
+INFO 2025-09-02 14:05:59,511 basehttp "POST /api/tasks/ HTTP/1.1" 201 306
+INFO 2025-09-02 14:06:21,910 views New task created.
+INFO 2025-09-02 14:06:21,913 basehttp "POST /api/tasks/ HTTP/1.1" 201 310
+INFO 2025-09-02 14:06:42,706 views New task created.
+INFO 2025-09-02 14:06:42,709 basehttp "POST /api/tasks/ HTTP/1.1" 201 311
+INFO 2025-09-02 14:06:58,104 basehttp "GET /api/tasks/ HTTP/1.1" 200 981
+INFO 2025-09-02 14:07:15,941 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:07:16,645 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:07:18,202 basehttp "GET /api/tasks/ HTTP/1.1" 200 395
+INFO 2025-09-02 14:08:06,700 basehttp "GET /api/tasks/?page=2 HTTP/1.1" 200 429
