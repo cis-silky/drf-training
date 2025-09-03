@@ -14,6 +14,7 @@ from .views import (
     PendingTaskListView,
     CompleteMultipleTasksView,
     UserWithPhoneListView,
+    MyTokenObtainPairView,
 )
 from django.urls import path, include
 from rest_framework_simplejwt.views import (
@@ -34,7 +35,7 @@ urlpatterns = [
     #     RegisterViewForInheritance.as_view(),
     #     name="register-inheritance",
     # ),
-    path("login/", TokenObtainPairView.as_view(), name="login"),
+    path("login/", MyTokenObtainPairView.as_view(), name="login"),
     path("token/refresh/", TokenRefreshView.as_view(), name="token_refresh"),
     path("tasks-apiview/", TaskAPIView.as_view(), name="task_apiview"),
     path("tasks-genericview/", TaskGenericAPIView.as_view(), name="task_genericview"),

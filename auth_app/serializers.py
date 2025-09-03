@@ -9,6 +9,8 @@ import logging
 
 logger = logging.getLogger("myapp")
 
+from rest_framework_simplejwt.serializers import TokenObtainPairSerializer
+
 
 # With multi-table inheritance, you don’t need Profile.objects.create(user=user) — because Profile already includes User fields.
 # class RegisterSerializerForInheritance(serializers.ModelSerializer):
@@ -36,8 +38,10 @@ class RegisterSerializer(serializers.ModelSerializer):
     def create(self, validated_data):
         user = User.objects.create_user(**validated_data)
 
-        logger.info(f"New user created: {user.username}, Email: {user.email}, Phone: {user.phone}")
-        
+        logger.info(
+            f"New user created: {user.username}, Email: {user.email}, Phone: {user.phone}"
+        )
+
         return user
         # user = User.objects.create_user(
         #     username=validated_data["username"],
@@ -46,10 +50,12 @@ class RegisterSerializer(serializers.ModelSerializer):
         # )
         # return user
 
+
 class UserListSerializer(serializers.ModelSerializer):
     class Meta:
         model = User
         fields = ("id", "username", "email", "phone")
+
 
 class TagSerializer(serializers.ModelSerializer):
     class Meta:
@@ -136,3 +142,22 @@ class TaskWriteSerializer(serializers.ModelSerializer):
     class Meta:
         model = Task
         fields = ["task", "completed"]
+
+
+# the class (cls) → to know which serializer defines the behavior
+class MyTokenObtainPairSerializer(TokenObtainPairSerializer):
+    @classmethod
+    def get_token(cls, user):
+        token = super().get_token(user)
+
+        token["username"] = user.username
+
+        return token
+
+    def validate(self, attrs):
+        data = super().validate(attrs)
+
+        data["user_id"] = self.user.id
+        data["email"] = self.user.email
+
+        return data

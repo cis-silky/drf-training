@@ -7,6 +7,7 @@ from .serializers import (
     TaskWriteSerializer,
     TaskReadSerializer,
     # RegisterSerializerForInheritance,
+    MyTokenObtainPairSerializer,
 )
 from .models import Task, PendingTask, CompletedTask, CustomUserWithPhone
 from .permission import IsTaskAuthorOrReadOnly
@@ -21,6 +22,7 @@ from rest_framework import status
 from django.db import transaction
 import logging
 from rest_framework.pagination import PageNumberPagination
+from rest_framework_simplejwt.views import TokenObtainPairView
 
 logger = logging.getLogger("myapp")
 
@@ -53,8 +55,11 @@ class RegisterView(generics.CreateAPIView):
 #     serializer_class = ProfileSerializer
 #     permission_classes = [IsAuthenticated]
 
+
 #     def get_object(self):
 #         return self.request.user.profile
+class MyTokenObtainPairView(TokenObtainPairView):
+    serializer_class = MyTokenObtainPairSerializer
 
 
 class UserWithPhoneListView(generics.ListAPIView):
