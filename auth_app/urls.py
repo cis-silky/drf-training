@@ -14,6 +14,7 @@ from .views import (
     PendingTaskListView,
     CompleteMultipleTasksView,
     UserWithPhoneListView,
+    TagListView,
 )
 from django.urls import path, include
 from rest_framework_simplejwt.views import (
@@ -53,4 +54,5 @@ urlpatterns = [
         CompleteMultipleTasksView.as_view(),
         name="complete-multiple-tasks",
     ),
+    path("tags/", TagListView.as_view(), name="tag_list"),
 ]

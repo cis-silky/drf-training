@@ -7,8 +7,9 @@ from .serializers import (
     TaskWriteSerializer,
     TaskReadSerializer,
     # RegisterSerializerForInheritance,
+    TagSerializer,
 )
-from .models import Task, PendingTask, CompletedTask, CustomUserWithPhone
+from .models import Task, PendingTask, CompletedTask, CustomUserWithPhone, Tag
 from .permission import IsTaskAuthorOrReadOnly
 from rest_framework import viewsets
 from rest_framework import generics
@@ -21,6 +22,13 @@ from rest_framework import status
 from django.db import transaction
 import logging
 from rest_framework.pagination import PageNumberPagination
+from rest_framework_simplejwt.views import (
+    TokenObtainPairView,
+    TokenRefreshView,
+)
+from django_filters.rest_framework import DjangoFilterBackend
+from rest_framework.filters import OrderingFilter
+
 
 logger = logging.getLogger("myapp")
 
@@ -67,6 +75,11 @@ class CompletedTaskListView(generics.ListAPIView):
     serializer_class = TaskSerializer
 
 
+class TagListView(generics.ListAPIView):
+    queryset = Tag.objects.all()
+    serializer_class = TagSerializer
+
+
 class PendingTaskListView(generics.ListAPIView):
     queryset = PendingTask.objects.all()
     serializer_class = TaskSerializer
@@ -107,7 +120,7 @@ class CompleteMultipleTasksView(APIView):
 
 
 class TaskPagination(PageNumberPagination):
-    page_size = 1
+    page_size = 5
     page_size_query_param = "page_size"  # allow client to override page size
     max_page_size = 50
 
@@ -118,6 +131,12 @@ class TaskViewSet(viewsets.ModelViewSet):
     serializer_class = TaskSerializer
     permission_classes = [IsAuthenticated, IsTaskAuthorOrReadOnly]
     pagination_class = TaskPagination
+
+    filter_backends = [DjangoFilterBackend]
+    filterset_fields = ["title"]
+
+    filter_backends = [OrderingFilter]
+    ordering_fields = ["updated_at", "created_at"]
 
     def get_queryset(self):
         return Task.objects.filter(author=self.request.user)
