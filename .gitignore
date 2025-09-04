@@ -1,0 +1,29 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite database
+db.sqlite3
+
+# Logs
+*.log
+
+# Virtual environment
+venv/
+.env/
+
+# Media uploads
+media/
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# Django specific
+*.pot
+*.pyc~*
+*.mo
+
+# Migrations cache
+*/migrations/__pycache__/
