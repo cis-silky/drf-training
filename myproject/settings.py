@@ -193,3 +193,6 @@ SIMPLE_JWT = {
     "ACCESS_TOKEN_LIFETIME": timedelta(minutes=60),  # ⬅️ Increase as needed
     "REFRESH_TOKEN_LIFETIME": timedelta(days=7),  # ⬅️ Optional
 }
+
+# Email Backend Configuration
+EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"

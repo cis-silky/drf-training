@@ -9,7 +9,14 @@ from .serializers import (
     # RegisterSerializerForInheritance,
     TagSerializer,
 )
-from .models import Task, PendingTask, CompletedTask, CustomUserWithPhone, Tag
+from .models import (
+    Task,
+    PendingTask,
+    CompletedTask,
+    CustomUserWithPhone,
+    Tag,
+    CustomUser,
+)
 from .permission import IsTaskAuthorOrReadOnly
 from rest_framework import viewsets
 from rest_framework import generics
@@ -29,12 +36,71 @@ from rest_framework_simplejwt.views import (
 from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework.filters import OrderingFilter
 
+from .utils import generate_otp, send_otp_email
+from django.contrib.auth import authenticate
+from rest_framework.authtoken.models import Token
+from rest_framework_simplejwt.tokens import RefreshToken
+
 
 logger = logging.getLogger("myapp")
 
 
 # Create your views here.
 User = get_user_model()
+
+
+class LoginWithOTP(APIView):
+    def post(self, request):
+        email = request.data.get("email", "")
+        try:
+            user = CustomUser.objects.get(email=email)
+        except CustomUser.DoesNotExist:
+            return Response(
+                {"error": "User with this email does not exist."},
+                status=status.HTTP_404_NOT_FOUND,
+            )
+
+        otp = generate_otp()
+        user.otp = otp
+        user.save()
+
+        send_otp_email(email, otp)
+
+        return Response(
+            {"message": "OTP has been sent to your email."}, status=status.HTTP_200_OK
+        )
+
+
+class ValidateOTP(APIView):
+    def post(self, request):
+        email = request.data.get("email", "")
+        otp = request.data.get("otp", "")
+
+        try:
+            user = CustomUser.objects.get(email=email)
+        except CustomUser.DoesNotExist:
+            return Response(
+                {"error": "User with this email does not exist."},
+                status=status.HTTP_404_NOT_FOUND,
+            )
+
+        if user.otp == otp:
+            user.otp = None  # Reset the OTP field after successful validation
+            user.save()
+
+            refresh = RefreshToken.for_user(user)
+
+            return Response(
+                {
+                    "refresh": str(refresh),
+                    "access": str(refresh.access_token),
+                },
+                status=status.HTTP_200_OK,
+            )
+        else:
+            return Response(
+                {"error": "Invalid OTP."}, status=status.HTTP_400_BAD_REQUEST
+            )
 
 
 class RegisterView(generics.CreateAPIView):

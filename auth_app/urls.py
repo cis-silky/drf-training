@@ -15,6 +15,8 @@ from .views import (
     CompleteMultipleTasksView,
     UserWithPhoneListView,
     TagListView,
+    LoginWithOTP,
+    ValidateOTP,
 )
 from django.urls import path, include
 from rest_framework_simplejwt.views import (
@@ -55,4 +57,6 @@ urlpatterns = [
         name="complete-multiple-tasks",
     ),
     path("tags/", TagListView.as_view(), name="tag_list"),
+    path("login-with-otp/", LoginWithOTP.as_view(), name="login-with-otp"),
+    path("validate-otp/", ValidateOTP.as_view(), name="validate-otp"),
 ]
