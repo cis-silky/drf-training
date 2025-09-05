@@ -1,11 +1,18 @@
-from rest_framework.permissions import BasePermission
+from rest_framework.permissions import BasePermission, SAFE_METHODS
 
 
-class IsTaskAuthorOrReadOnly(BasePermission):
+class TaskPermission(BasePermission):
     """
-    Custom permission to only allow authors of a task to edit it.
+    - Admin can edit/delete any task
+    - Normal user can only edit/delete their own tasks
+    - View permissions handled by DjangoModelPermissions
     """
 
     def has_object_permission(self, request, view, obj):
-        # permissions are only allowed to the author of the task.
+
+        # Admins can do anything
+        if request.user.groups.filter(name="admin").exists():
+            return True
+
+        # Users can only edit/delete their own tasks
         return obj.author == request.user

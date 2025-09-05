@@ -31,13 +31,15 @@ class RegisterSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = User
-        fields = ("username", "password", "email", "phone")
+        fields = ("username", "password", "email", "phone", "role")
 
     def create(self, validated_data):
         user = User.objects.create_user(**validated_data)
 
-        logger.info(f"New user created: {user.username}, Email: {user.email}, Phone: {user.phone}")
-        
+        logger.info(
+            f"New user created: {user.username}, Email: {user.email}, Phone: {user.phone}"
+        )
+
         return user
         # user = User.objects.create_user(
         #     username=validated_data["username"],
@@ -46,10 +48,12 @@ class RegisterSerializer(serializers.ModelSerializer):
         # )
         # return user
 
+
 class UserListSerializer(serializers.ModelSerializer):
     class Meta:
         model = User
         fields = ("id", "username", "email", "phone")
+
 
 class TagSerializer(serializers.ModelSerializer):
     class Meta:

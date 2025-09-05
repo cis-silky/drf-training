@@ -9,7 +9,7 @@ from .serializers import (
     # RegisterSerializerForInheritance,
 )
 from .models import Task, PendingTask, CompletedTask, CustomUserWithPhone
-from .permission import IsTaskAuthorOrReadOnly
+from .permission import TaskPermission
 from rest_framework import viewsets
 from rest_framework import generics
 from django.contrib.auth import get_user_model
@@ -21,6 +21,7 @@ from rest_framework import status
 from django.db import transaction
 import logging
 from rest_framework.pagination import PageNumberPagination
+from rest_framework.permissions import DjangoModelPermissions
 
 logger = logging.getLogger("myapp")
 
@@ -107,7 +108,7 @@ class CompleteMultipleTasksView(APIView):
 
 
 class TaskPagination(PageNumberPagination):
-    page_size = 1
+    page_size = 5
     page_size_query_param = "page_size"  # allow client to override page size
     max_page_size = 50
 
@@ -116,7 +117,7 @@ class TaskPagination(PageNumberPagination):
 class TaskViewSet(viewsets.ModelViewSet):
     queryset = Task.objects.all()
     serializer_class = TaskSerializer
-    permission_classes = [IsAuthenticated, IsTaskAuthorOrReadOnly]
+    permission_classes = [IsAuthenticated, DjangoModelPermissions, TaskPermission]
     pagination_class = TaskPagination
 
     def get_queryset(self):
@@ -139,7 +140,7 @@ class TaskViewSet(viewsets.ModelViewSet):
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ USING APIVIEW ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 class TaskAPIView(APIView):
-    permission_classes = [IsAuthenticated, IsTaskAuthorOrReadOnly]
+    permission_classes = [IsAuthenticated, TaskPermission]
 
     def get(self, request):
         tasks = Task.objects.filter(author=self.request.user)
@@ -165,7 +166,7 @@ class TaskAPIView(APIView):
 class TaskGenericAPIView(GenericAPIView):
     queryset = Task.objects.all()
     serializer_class = TaskSerializer
-    permission_classes = [IsAuthenticated, IsTaskAuthorOrReadOnly]
+    permission_classes = [IsAuthenticated, TaskPermission]
 
     def get_queryset(self):
         # Only return tasks created by the logged-in user
@@ -226,7 +227,7 @@ class TaskCreateAPIView(generics.CreateAPIView):
 # 🔹 Retrieve a single task (only if user is the author)
 class TaskDetailAPIView(generics.RetrieveAPIView):
     serializer_class = TaskSerializer
-    permission_classes = [IsAuthenticated, IsTaskAuthorOrReadOnly]
+    permission_classes = [IsAuthenticated, TaskPermission]
 
     def get_queryset(self):
         return Task.objects.filter(author=self.request.user)
@@ -235,7 +236,7 @@ class TaskDetailAPIView(generics.RetrieveAPIView):
 # 🔹 Update a task (only by the author)
 class TaskUpdateAPIView(generics.UpdateAPIView):
     serializer_class = TaskSerializer
-    permission_classes = [IsAuthenticated, IsTaskAuthorOrReadOnly]
+    permission_classes = [IsAuthenticated, TaskPermission]
 
     def get_queryset(self):
         return Task.objects.filter(author=self.request.user)
@@ -244,7 +245,7 @@ class TaskUpdateAPIView(generics.UpdateAPIView):
 # 🔹 Delete a task (only by the author)
 class TaskDeleteAPIView(generics.DestroyAPIView):
     serializer_class = TaskSerializer
-    permission_classes = [IsAuthenticated, IsTaskAuthorOrReadOnly]
+    permission_classes = [IsAuthenticated, TaskPermission]
 
     def get_queryset(self):
         return Task.objects.filter(author=self.request.user)

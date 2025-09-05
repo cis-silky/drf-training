@@ -4,6 +4,7 @@ from django.contrib.auth.models import (
     AbstractBaseUser,
     BaseUserManager,
     PermissionsMixin,
+    Group,
 )
 from django.contrib.auth.models import AbstractUser
 from django.core.validators import RegexValidator
@@ -18,11 +19,25 @@ phone_regex = RegexValidator(
 
 class CustomUser(AbstractUser):
     phone = models.CharField(
-        max_length=13, validators=[phone_regex], unique=True  # +91 + 10 digits
+        max_length=13, validators=[phone_regex], unique=True, blank=True, null=True
     )
+
+    ROLE_CHOICES = (("admin", "Admin"), ("user", "User"))
+
+    role = models.CharField(max_length=15, choices=ROLE_CHOICES, default="user")
 
     def __str__(self):
         return self.email or self.username
+
+    def save(self, *args, **kwargs):
+        super().save(*args, **kwargs)  # Save user first
+
+        # Ensure group exists
+        group, created = Group.objects.get_or_create(name=self.role)
+
+        # Assign user to group (and remove from others)
+        self.groups.clear()
+        self.groups.add(group)
 
 
 class BaseModel(models.Model):
