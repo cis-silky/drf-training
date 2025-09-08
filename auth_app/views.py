@@ -21,6 +21,11 @@ from rest_framework import status
 from django.db import transaction
 import logging
 from rest_framework.pagination import PageNumberPagination
+<<<<<<< Updated upstream
+=======
+from rest_framework.permissions import DjangoModelPermissions
+from rest_framework.decorators import action
+>>>>>>> Stashed changes
 
 logger = logging.getLogger("myapp")
 
@@ -130,6 +135,18 @@ class TaskViewSet(viewsets.ModelViewSet):
         context = super().get_serializer_context()
         context["show_author_details"] = "true"
         return context
+    
+    @action(detail=False, methods=['get'])
+    def completed_tasks(self, request):
+        completed_tasks = self.get_queryset().filter(completed=True)
+        page = self.paginate_queryset(completed_tasks)
+        if page is not None:
+            serializer = self.get_serializer(page, many=True)
+            return self.get_paginated_response(serializer.data)
+
+        serializer = self.get_serializer(completed_tasks, many=True)
+        return Response(serializer.data)
+        
 
     # def get_serializer_class(self):
     #     if self.request.method in ["POST", "PUT", "PATCH"]:
