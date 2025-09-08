@@ -1,0 +1,712 @@
+INFO 2025-09-02 13:45:08,357 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:45:09,759 autoreload /home/cis/Desktop/python/rest/authentication/myproject/myproject/settings.py changed, reloading.
+INFO 2025-09-02 13:45:10,318 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:45:18,956 autoreload /home/cis/Desktop/python/rest/authentication/myproject/myproject/settings.py changed, reloading.
+INFO 2025-09-02 13:45:19,512 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:46:38,701 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:46:39,299 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:49:11,068 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-02 13:49:11,684 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:49:13,114 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-02 13:49:13,643 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:49:20,218 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-02 13:49:20,765 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:49:28,357 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:49:28,939 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:49:33,464 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-02 13:49:34,009 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:50:27,078 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:50:27,645 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:50:47,682 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:50:48,252 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:50:50,686 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:50:51,268 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:50:58,860 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:50:59,464 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:51:03,963 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:51:04,529 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:51:16,231 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:51:16,821 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:51:35,793 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 13:51:36,392 autoreload Watching for file changes with StatReloader
+WARNING 2025-09-02 13:51:58,537 log Bad Request: /api/register/
+WARNING 2025-09-02 13:51:58,539 basehttp "POST /api/register/ HTTP/1.1" 400 50
+INFO 2025-09-02 13:52:07,033 serializers New user created: amishi, Email: amishi@mailinator.com, Phone: +911234567899
+INFO 2025-09-02 13:52:07,034 basehttp "POST /api/register/ HTTP/1.1" 201 77
+INFO 2025-09-02 13:59:16,711 autoreload /home/cis/Desktop/python/rest/authentication/myproject/myproject/settings.py changed, reloading.
+INFO 2025-09-02 13:59:17,281 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:59:18,696 autoreload /home/cis/Desktop/python/rest/authentication/myproject/myproject/settings.py changed, reloading.
+INFO 2025-09-02 13:59:19,250 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 13:59:20,655 autoreload /home/cis/Desktop/python/rest/authentication/myproject/myproject/settings.py changed, reloading.
+INFO 2025-09-02 13:59:21,256 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:00:56,774 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:00:57,347 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:01:09,920 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:01:10,515 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:01:11,998 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:01:12,562 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:01:24,271 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:01:24,837 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:01:28,308 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:01:28,921 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:01:47,293 basehttp "POST /api/login/ HTTP/1.1" 200 489
+INFO 2025-09-02 14:02:02,625 basehttp "GET /api/tasks/ HTTP/1.1" 200 52
+INFO 2025-09-02 14:02:13,994 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:02:14,624 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:02:16,956 basehttp "GET /api/tasks/ HTTP/1.1" 200 52
+INFO 2025-09-02 14:03:53,608 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:03:54,181 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:03:56,104 basehttp "GET /api/tasks/ HTTP/1.1" 200 52
+INFO 2025-09-02 14:04:15,381 basehttp "POST /api/login/ HTTP/1.1" 200 489
+INFO 2025-09-02 14:05:59,505 views New task created.
+INFO 2025-09-02 14:05:59,511 basehttp "POST /api/tasks/ HTTP/1.1" 201 306
+INFO 2025-09-02 14:06:21,910 views New task created.
+INFO 2025-09-02 14:06:21,913 basehttp "POST /api/tasks/ HTTP/1.1" 201 310
+INFO 2025-09-02 14:06:42,706 views New task created.
+INFO 2025-09-02 14:06:42,709 basehttp "POST /api/tasks/ HTTP/1.1" 201 311
+INFO 2025-09-02 14:06:58,104 basehttp "GET /api/tasks/ HTTP/1.1" 200 981
+INFO 2025-09-02 14:07:15,941 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-02 14:07:16,645 autoreload Watching for file changes with StatReloader
+INFO 2025-09-02 14:07:18,202 basehttp "GET /api/tasks/ HTTP/1.1" 200 395
+INFO 2025-09-02 14:08:06,700 basehttp "GET /api/tasks/?page=2 HTTP/1.1" 200 429
+INFO 2025-09-05 10:10:15,361 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:13:05,023 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:18:26,202 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:18:26,788 autoreload Watching for file changes with StatReloader
+WARNING 2025-09-05 11:19:26,813 log Not Found: /
+WARNING 2025-09-05 11:19:26,814 basehttp "GET / HTTP/1.1" 404 2476
+WARNING 2025-09-05 11:19:26,913 log Not Found: /favicon.ico
+WARNING 2025-09-05 11:19:26,914 basehttp "GET /favicon.ico HTTP/1.1" 404 2527
+INFO 2025-09-05 11:19:32,461 basehttp "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-09-05 11:19:32,508 basehttp "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4173
+INFO 2025-09-05 11:19:32,570 basehttp "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2025-09-05 11:19:32,571 basehttp "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2025-09-05 11:19:32,574 basehttp "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2025-09-05 11:19:32,586 basehttp "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2025-09-05 11:19:32,588 basehttp "GET /static/admin/css/login.css HTTP/1.1" 304 0
+INFO 2025-09-05 11:19:32,625 basehttp "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2025-09-05 11:19:32,690 basehttp "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2025-09-05 11:19:40,864 basehttp "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-09-05 11:19:40,899 basehttp "GET /admin/ HTTP/1.1" 200 7166
+INFO 2025-09-05 11:19:40,997 basehttp "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-09-05 11:19:40,998 basehttp "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2025-09-05 11:19:40,998 basehttp "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-09-05 11:26:21,378 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:26:21,963 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:26:27,493 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:26:28,041 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:26:32,537 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:26:33,094 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:26:36,549 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:26:37,141 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:26:40,614 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:26:41,151 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:26:43,583 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:26:44,153 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:27:05,194 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:27:05,797 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:27:09,257 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:27:09,903 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:32:18,164 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:32:18,780 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:32:20,177 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:32:20,715 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:32:35,579 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:32:36,139 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:32:52,531 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:34:15,934 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-05 11:34:16,575 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:34:17,979 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-05 11:34:18,550 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:34:26,125 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-05 11:34:26,682 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:34:28,100 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-05 11:34:28,665 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:37:57,794 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-05 11:37:58,398 autoreload Watching for file changes with StatReloader
+ERROR 2025-09-05 11:38:48,815 log Internal Server Error: /api/register/
+Traceback (most recent call last):
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/generics.py", line 194, in post
+    return self.create(request, *args, **kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/mixins.py", line 18, in create
+    serializer.is_valid(raise_exception=True)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 444, in run_validation
+    value = self.to_internal_value(data)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 497, in to_internal_value
+    for field in fields:
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 380, in _writable_fields
+    for field in self.fields.values():
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 1105, in get_fields
+    field_class, field_kwargs = self.build_field(
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 1251, in build_field
+    return self.build_unknown_field(field_name, model_class)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 1369, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name ` role` is not valid for model `CustomUser` in `auth_app.serializers.RegisterSerializer`.
+ERROR 2025-09-05 11:38:48,818 basehttp "POST /api/register/ HTTP/1.1" 500 150195
+INFO 2025-09-05 11:39:04,920 autoreload Watching for file changes with StatReloader
+ERROR 2025-09-05 11:39:09,118 log Internal Server Error: /api/register/
+Traceback (most recent call last):
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/generics.py", line 194, in post
+    return self.create(request, *args, **kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/mixins.py", line 18, in create
+    serializer.is_valid(raise_exception=True)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 444, in run_validation
+    value = self.to_internal_value(data)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 497, in to_internal_value
+    for field in fields:
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 380, in _writable_fields
+    for field in self.fields.values():
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 374, in fields
+    for key, value in self.get_fields().items():
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 1105, in get_fields
+    field_class, field_kwargs = self.build_field(
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 1251, in build_field
+    return self.build_unknown_field(field_name, model_class)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 1369, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name ` role` is not valid for model `CustomUser` in `auth_app.serializers.RegisterSerializer`.
+ERROR 2025-09-05 11:39:09,121 basehttp "POST /api/register/ HTTP/1.1" 500 150195
+INFO 2025-09-05 11:40:11,741 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-05 11:40:12,331 autoreload Watching for file changes with StatReloader
+WARNING 2025-09-05 11:40:27,325 log Bad Request: /api/register/
+WARNING 2025-09-05 11:40:27,325 basehttp "POST /api/register/ HTTP/1.1" 400 58
+INFO 2025-09-05 11:40:49,002 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/admin.py changed, reloading.
+INFO 2025-09-05 11:40:49,585 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:41:15,196 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:41:22,096 basehttp "GET /admin/ HTTP/1.1" 200 7793
+INFO 2025-09-05 11:41:23,190 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 10934
+INFO 2025-09-05 11:41:23,230 basehttp "GET /static/admin/css/changelists.css HTTP/1.1" 200 6878
+INFO 2025-09-05 11:41:23,233 basehttp "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-09-05 11:41:23,244 basehttp "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2025-09-05 11:41:23,249 basehttp "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2025-09-05 11:41:23,253 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 11:41:23,254 basehttp "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2025-09-05 11:41:23,255 basehttp "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2025-09-05 11:41:23,255 basehttp "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2025-09-05 11:41:23,262 basehttp "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2025-09-05 11:41:23,264 basehttp "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2025-09-05 11:41:23,311 basehttp "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-09-05 11:41:23,343 basehttp "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-09-05 11:41:51,252 serializers New user created: angel, Email: angel@mailinator.com, Phone: None
+INFO 2025-09-05 11:41:51,253 basehttp "POST /api/register/ HTTP/1.1" 201 78
+INFO 2025-09-05 11:41:57,691 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 11229
+INFO 2025-09-05 11:41:57,727 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 11:41:59,045 basehttp "GET /admin/auth_app/customuser/5/change/ HTTP/1.1" 200 24114
+INFO 2025-09-05 11:41:59,082 basehttp "GET /static/admin/js/calendar.js HTTP/1.1" 200 9141
+INFO 2025-09-05 11:41:59,082 basehttp "GET /static/admin/css/forms.css HTTP/1.1" 200 8525
+INFO 2025-09-05 11:41:59,084 basehttp "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19319
+INFO 2025-09-05 11:41:59,086 basehttp "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2025-09-05 11:41:59,090 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 11:41:59,127 basehttp "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2025-09-05 11:41:59,128 basehttp "GET /static/admin/css/widgets.css HTTP/1.1" 200 11991
+INFO 2025-09-05 11:41:59,212 basehttp "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 677
+INFO 2025-09-05 11:41:59,212 basehttp "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1086
+INFO 2025-09-05 11:42:15,649 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 11229
+INFO 2025-09-05 11:42:15,679 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 11:42:16,872 basehttp "GET /admin/auth_app/customuser/5/change/ HTTP/1.1" 200 24114
+INFO 2025-09-05 11:42:16,904 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 11:42:19,410 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 11229
+INFO 2025-09-05 11:42:19,443 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 11:42:21,766 basehttp "GET /admin/auth_app/customuser/4/change/ HTTP/1.1" 200 24166
+INFO 2025-09-05 11:42:21,797 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 11:42:26,100 basehttp "POST /admin/auth_app/customuser/4/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 11:42:26,131 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 11447
+INFO 2025-09-05 11:42:26,198 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 11:42:26,271 basehttp "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2025-09-05 11:55:52,321 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:55:52,922 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:56:11,889 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:56:12,449 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:56:17,978 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:56:18,546 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:57:47,310 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:57:47,877 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 11:57:49,085 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 11:57:49,600 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 12:04:14,112 autoreload Watching for file changes with StatReloader
+ERROR 2025-09-05 12:04:17,246 log Internal Server Error: /admin/auth/group/
+Traceback (most recent call last):
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/backends/sqlite3/base.py", line 360, in execute
+    return super().execute(query, params)
+sqlite3.OperationalError: no such column: auth_app_customuser.groups_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/contrib/admin/options.py", line 719, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/utils/decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/utils/decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/views/decorators/cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/contrib/admin/sites.py", line 234, in inner
+    if not self.has_permission(request):
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/contrib/admin/sites.py", line 207, in has_permission
+    return request.user.is_active and request.user.is_staff
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/utils/functional.py", line 251, in inner
+    self._setup()
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/utils/functional.py", line 404, in _setup
+    self._wrapped = self._setupfunc()
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/contrib/auth/middleware.py", line 40, in <lambda>
+    request.user = SimpleLazyObject(lambda: get_user(request))
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/contrib/auth/middleware.py", line 20, in get_user
+    request._cached_user = auth.get_user(request)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/contrib/auth/__init__.py", line 311, in get_user
+    user = backend.get_user(user_id)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/contrib/auth/backends.py", line 232, in get_user
+    user = UserModel._default_manager.get(pk=user_id)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/models/query.py", line 629, in get
+    num = len(clone)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/models/query.py", line 366, in __len__
+    self._fetch_all()
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/models/query.py", line 1949, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/models/query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/db/backends/sqlite3/base.py", line 360, in execute
+    return super().execute(query, params)
+django.db.utils.OperationalError: no such column: auth_app_customuser.groups_id
+ERROR 2025-09-05 12:04:17,252 basehttp "GET /admin/auth/group/ HTTP/1.1" 500 195940
+INFO 2025-09-05 12:06:02,453 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 12:06:03,014 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 12:07:54,787 basehttp "GET /admin/auth/group/ HTTP/1.1" 200 9067
+INFO 2025-09-05 12:07:54,827 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 12:07:54,851 basehttp "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-09-05 12:07:56,445 basehttp "GET /admin/auth/group/ HTTP/1.1" 200 9067
+INFO 2025-09-05 12:07:56,476 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 12:10:09,796 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 12:10:10,431 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 12:10:23,171 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 12:10:23,738 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 12:10:25,146 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 12:10:25,724 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 12:59:00,991 serializers New user created: priya, Email: priya@mailinator.com, Phone: None
+INFO 2025-09-05 12:59:00,993 basehttp "POST /api/register/ HTTP/1.1" 201 78
+INFO 2025-09-05 12:59:07,452 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 11524
+INFO 2025-09-05 12:59:07,485 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 12:59:09,340 basehttp "GET /admin/auth_app/customuser/6/change/ HTTP/1.1" 200 24158
+INFO 2025-09-05 12:59:09,380 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 12:59:17,200 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 11524
+INFO 2025-09-05 12:59:17,230 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 12:59:19,668 basehttp "GET /admin/auth_app/customuser/4/change/ HTTP/1.1" 200 24201
+INFO 2025-09-05 12:59:19,696 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 12:59:35,042 basehttp "GET /admin/auth/group/add/?_to_field=id&_popup=1 HTTP/1.1" 200 9003
+INFO 2025-09-05 12:59:35,120 basehttp "GET /static/admin/js/SelectBox.js HTTP/1.1" 200 4530
+INFO 2025-09-05 12:59:35,121 basehttp "GET /static/admin/js/SelectFilter2.js HTTP/1.1" 200 15845
+INFO 2025-09-05 12:59:35,126 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 12:59:35,168 basehttp "GET /static/admin/img/selector-icons.svg HTTP/1.1" 200 3291
+INFO 2025-09-05 12:59:58,362 serializers New user created: admin2, Email: admin2@mailinator.com, Phone: None
+INFO 2025-09-05 12:59:58,364 basehttp "POST /api/register/ HTTP/1.1" 201 81
+INFO 2025-09-05 13:00:04,915 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 11821
+INFO 2025-09-05 13:00:04,950 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:00:06,786 basehttp "GET /admin/auth_app/customuser/7/change/ HTTP/1.1" 200 24199
+INFO 2025-09-05 13:00:06,854 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:12:23,128 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:12:23,792 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:12:34,368 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:12:34,924 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:13:28,204 basehttp "GET /admin/auth/group/ HTTP/1.1" 200 10590
+INFO 2025-09-05 13:13:28,240 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:13:29,621 basehttp "GET /admin/auth/group/1/change/ HTTP/1.1" 200 14349
+INFO 2025-09-05 13:13:29,651 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:14:40,456 basehttp "POST /admin/auth/group/1/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:14:40,484 basehttp "GET /admin/auth/group/ HTTP/1.1" 200 10784
+INFO 2025-09-05 13:14:40,559 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-09-05 13:15:19,136 log Bad Request: /api/login/
+WARNING 2025-09-05 13:15:19,137 basehttp "POST /api/login/ HTTP/1.1" 400 40
+INFO 2025-09-05 13:15:38,307 basehttp "POST /api/login/ HTTP/1.1" 200 489
+INFO 2025-09-05 13:15:57,016 basehttp "GET /api/tasks/ HTTP/1.1" 200 395
+WARNING 2025-09-05 13:17:27,556 log Forbidden: /api/tasks/apiview/
+WARNING 2025-09-05 13:17:27,557 basehttp "POST /api/tasks/apiview/ HTTP/1.1" 403 63
+INFO 2025-09-05 13:21:35,946 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:21:36,521 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:22:00,463 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:22:00,995 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:22:02,318 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:22:02,890 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:24:23,216 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:24:23,774 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:24:27,231 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:24:27,804 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:24:37,462 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:24:38,034 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:24:41,315 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:24:41,854 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:24:45,136 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:24:45,658 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:24:47,896 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:24:48,450 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:24:50,696 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:24:51,217 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:24:55,499 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:24:56,040 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:25:08,813 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:25:09,366 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:25:11,608 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:25:12,156 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:25:29,060 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:25:29,606 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:25:38,201 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:25:38,747 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:25:42,226 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:25:42,789 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:26:06,938 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:26:07,520 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:26:47,229 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:26:47,791 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:26:49,193 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:26:49,754 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:26:53,205 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:26:53,785 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:27:02,425 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:27:02,985 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:28:02,557 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:28:03,133 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:28:04,339 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:28:04,870 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:28:08,369 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:28:08,915 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:28:21,664 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:28:22,263 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:28:55,736 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:28:56,284 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:28:58,727 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:28:59,334 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:29:00,769 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:29:01,273 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:29:08,863 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:29:09,427 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:29:11,822 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:29:12,351 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:29:30,217 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:29:30,862 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:32:36,977 basehttp "GET /api/tasks/ HTTP/1.1" 200 395
+INFO 2025-09-05 13:33:12,486 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:33:13,074 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:33:18,792 basehttp "POST /api/login/ HTTP/1.1" 200 489
+INFO 2025-09-05 13:33:40,486 basehttp "GET /api/tasks/ HTTP/1.1" 200 395
+INFO 2025-09-05 13:33:52,972 basehttp "GET /admin/auth_app/task/ HTTP/1.1" 200 10541
+INFO 2025-09-05 13:33:53,000 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:33:55,305 basehttp "GET /admin/auth_app/task/ HTTP/1.1" 200 10541
+INFO 2025-09-05 13:33:55,331 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:34:03,494 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:34:04,121 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:34:06,172 basehttp "GET /api/tasks/ HTTP/1.1" 200 981
+INFO 2025-09-05 13:34:28,888 basehttp "POST /api/login/ HTTP/1.1" 200 489
+INFO 2025-09-05 13:36:37,237 basehttp "GET /api/tasks/ HTTP/1.1" 200 52
+INFO 2025-09-05 13:39:20,745 basehttp "GET /admin/auth/group/ HTTP/1.1" 200 10590
+INFO 2025-09-05 13:39:20,776 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:39:21,831 basehttp "GET /admin/auth/group/1/change/ HTTP/1.1" 200 14358
+INFO 2025-09-05 13:39:21,864 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:39:26,855 basehttp "POST /admin/auth/group/1/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:39:26,881 basehttp "GET /admin/auth/group/ HTTP/1.1" 200 10784
+INFO 2025-09-05 13:39:26,955 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:39:37,228 basehttp "GET /api/tasks/ HTTP/1.1" 200 52
+INFO 2025-09-05 13:39:56,164 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:40:07,894 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:40:08,459 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:40:13,053 basehttp "GET /api/tasks/ HTTP/1.1" 200 52
+INFO 2025-09-05 13:40:42,103 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:40:42,737 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:40:44,170 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:40:44,749 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:40:46,162 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:40:46,735 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:40:50,210 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:40:50,782 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:40:54,255 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:40:54,848 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:40:56,947 basehttp "GET /api/tasks/ HTTP/1.1" 200 984
+INFO 2025-09-05 13:41:09,825 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:41:10,423 autoreload Watching for file changes with StatReloader
+ERROR 2025-09-05 13:42:14,439 log Internal Server Error: /api/tasks/2
+Traceback (most recent call last):
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/utils/deprecation.py", line 122, in __call__
+    response = self.process_response(request, response)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/middleware/common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/middleware/common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via PATCH, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining PATCH data. Change your form to point to 127.0.0.1:8000/api/tasks/2/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2025-09-05 13:42:14,441 basehttp "PATCH /api/tasks/2 HTTP/1.1" 500 73207
+WARNING 2025-09-05 13:42:27,054 log Unauthorized: /api/tasks/2/
+WARNING 2025-09-05 13:42:27,055 basehttp "PATCH /api/tasks/2/ HTTP/1.1" 401 172
+INFO 2025-09-05 13:42:38,290 basehttp "POST /api/login/ HTTP/1.1" 200 489
+WARNING 2025-09-05 13:42:57,580 log Forbidden: /api/tasks/2/
+WARNING 2025-09-05 13:42:57,581 basehttp "PATCH /api/tasks/2/ HTTP/1.1" 403 63
+INFO 2025-09-05 13:43:07,206 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 13:43:07,833 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:43:28,923 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:43:29,535 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:43:30,949 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:43:31,599 autoreload Watching for file changes with StatReloader
+WARNING 2025-09-05 13:44:07,414 log Forbidden: /api/tasks/apiview/
+WARNING 2025-09-05 13:44:07,415 basehttp "POST /api/tasks/apiview/ HTTP/1.1" 403 63
+INFO 2025-09-05 13:44:23,712 basehttp "GET /admin/auth/group/1/change/ HTTP/1.1" 200 14358
+INFO 2025-09-05 13:44:23,750 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:44:40,244 basehttp "POST /admin/auth/group/1/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:44:40,288 basehttp "GET /admin/auth/group/ HTTP/1.1" 200 10784
+INFO 2025-09-05 13:44:40,359 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:44:49,425 basehttp "POST /api/login/ HTTP/1.1" 200 489
+WARNING 2025-09-05 13:45:07,708 log Forbidden: /api/tasks/apiview/
+WARNING 2025-09-05 13:45:07,708 basehttp "POST /api/tasks/apiview/ HTTP/1.1" 403 63
+INFO 2025-09-05 13:45:20,643 basehttp "GET /admin/auth/group/1/change/ HTTP/1.1" 200 14376
+INFO 2025-09-05 13:45:20,676 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:45:26,289 basehttp "POST /admin/auth/group/1/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:45:26,316 basehttp "GET /admin/auth/group/ HTTP/1.1" 200 10784
+INFO 2025-09-05 13:45:26,389 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:45:34,230 autoreload Watching for file changes with StatReloader
+WARNING 2025-09-05 13:45:37,415 log Forbidden: /api/tasks/apiview/
+WARNING 2025-09-05 13:45:37,416 basehttp "POST /api/tasks/apiview/ HTTP/1.1" 403 63
+INFO 2025-09-05 13:46:00,609 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:46:01,151 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:46:27,344 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:46:27,908 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:47:12,721 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:47:13,300 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:47:15,760 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:47:16,351 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:47:17,750 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:47:18,286 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:47:20,706 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:47:21,248 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:47:29,867 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:47:30,401 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:47:32,828 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:47:33,379 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:47:39,928 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:47:40,462 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:47:42,905 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:47:43,454 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:47:50,003 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:47:50,547 autoreload Watching for file changes with StatReloader
+WARNING 2025-09-05 13:47:56,857 log Forbidden: /api/tasks/apiview/
+WARNING 2025-09-05 13:47:56,858 basehttp "POST /api/tasks/apiview/ HTTP/1.1" 403 63
+WARNING 2025-09-05 13:48:23,650 log Forbidden: /api/tasks/apiview/
+WARNING 2025-09-05 13:48:23,651 basehttp "POST /api/tasks/apiview/ HTTP/1.1" 403 63
+INFO 2025-09-05 13:48:33,597 basehttp "GET /admin/auth/group/1/change/ HTTP/1.1" 200 14376
+INFO 2025-09-05 13:48:33,631 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:48:36,866 basehttp "POST /admin/auth/group/1/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:48:36,912 basehttp "GET /admin/auth/group/ HTTP/1.1" 200 10784
+INFO 2025-09-05 13:48:36,985 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:48:39,141 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 11821
+INFO 2025-09-05 13:48:39,174 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:48:41,966 basehttp "GET /admin/auth_app/customuser/3/change/ HTTP/1.1" 200 24212
+INFO 2025-09-05 13:48:42,011 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:48:51,190 basehttp "POST /admin/auth_app/customuser/3/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:48:51,221 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12040
+INFO 2025-09-05 13:48:51,289 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:48:56,179 autoreload Watching for file changes with StatReloader
+WARNING 2025-09-05 13:49:00,167 log Method Not Allowed: /api/tasks/apiview/
+WARNING 2025-09-05 13:49:00,167 basehttp "POST /api/tasks/apiview/ HTTP/1.1" 405 41
+INFO 2025-09-05 13:49:21,509 basehttp "GET /admin/auth_app/customuser/3/change/ HTTP/1.1" 200 24221
+INFO 2025-09-05 13:49:21,550 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:49:28,533 basehttp "POST /admin/auth_app/customuser/3/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:49:28,582 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12040
+INFO 2025-09-05 13:49:28,650 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-09-05 13:49:54,605 log Method Not Allowed: /api/tasks/apiview/
+WARNING 2025-09-05 13:49:54,606 basehttp "POST /api/tasks/apiview/ HTTP/1.1" 405 41
+INFO 2025-09-05 13:50:24,643 basehttp "POST /api/login/ HTTP/1.1" 200 489
+WARNING 2025-09-05 13:50:42,934 log Forbidden: /api/tasks/apiview/
+WARNING 2025-09-05 13:50:42,935 basehttp "POST /api/tasks/apiview/ HTTP/1.1" 403 63
+WARNING 2025-09-05 13:51:14,995 log Forbidden: /api/tasks/apiview/
+WARNING 2025-09-05 13:51:14,995 basehttp "POST /api/tasks/apiview/ HTTP/1.1" 403 63
+INFO 2025-09-05 13:51:45,800 basehttp "GET /api/tasks/ HTTP/1.1" 200 981
+WARNING 2025-09-05 13:52:34,045 log Unauthorized: /api/tasks/
+WARNING 2025-09-05 13:53:08,784 log Forbidden: /api/tasks/
+WARNING 2025-09-05 13:53:08,785 basehttp "POST /api/tasks/ HTTP/1.1" 403 63
+INFO 2025-09-05 13:54:03,863 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-05 13:54:04,558 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:54:06,015 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-05 13:54:06,596 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:54:09,045 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-05 13:54:09,670 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:54:12,143 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/serializers.py changed, reloading.
+INFO 2025-09-05 13:54:12,657 autoreload Watching for file changes with StatReloader
+WARNING 2025-09-05 13:54:16,741 log Forbidden: /api/tasks/
+WARNING 2025-09-05 13:54:16,742 basehttp "POST /api/tasks/ HTTP/1.1" 403 63
+INFO 2025-09-05 13:54:46,368 basehttp "GET /admin/auth_app/customuser/1/change/ HTTP/1.1" 200 24185
+INFO 2025-09-05 13:54:46,407 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:54:51,320 basehttp "POST /admin/auth_app/customuser/1/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:54:51,372 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12039
+INFO 2025-09-05 13:54:51,442 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:55:00,480 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:55:06,424 basehttp "POST /api/login/ HTTP/1.1" 200 489
+INFO 2025-09-05 13:55:28,618 views New task created.
+INFO 2025-09-05 13:55:28,620 basehttp "POST /api/tasks/ HTTP/1.1" 201 317
+INFO 2025-09-05 13:56:27,208 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 13:56:27,833 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 13:56:37,907 basehttp "GET /admin/auth_app/customuser/6/change/ HTTP/1.1" 200 24194
+INFO 2025-09-05 13:56:37,943 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:56:41,974 basehttp "POST /admin/auth_app/customuser/6/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:56:42,025 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12039
+INFO 2025-09-05 13:56:42,095 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:56:44,207 basehttp "GET /admin/auth_app/customuser/5/change/ HTTP/1.1" 200 24185
+INFO 2025-09-05 13:56:44,242 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:56:47,225 basehttp "POST /admin/auth_app/customuser/5/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:56:47,259 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12039
+INFO 2025-09-05 13:56:47,331 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:56:51,275 basehttp "GET /admin/auth_app/customuser/4/change/ HTTP/1.1" 200 24237
+INFO 2025-09-05 13:56:51,312 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:56:54,350 basehttp "POST /admin/auth_app/customuser/4/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:56:54,380 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12039
+INFO 2025-09-05 13:56:54,452 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:56:59,187 basehttp "GET /admin/auth_app/customuser/4/change/ HTTP/1.1" 200 24246
+INFO 2025-09-05 13:56:59,222 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:57:01,207 basehttp "POST /admin/auth_app/customuser/4/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:57:01,240 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12039
+INFO 2025-09-05 13:57:01,315 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:57:04,611 basehttp "GET /admin/auth_app/customuser/3/change/ HTTP/1.1" 200 24221
+INFO 2025-09-05 13:57:04,644 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:57:06,956 basehttp "POST /admin/auth_app/customuser/3/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:57:06,984 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12040
+INFO 2025-09-05 13:57:07,056 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:57:08,621 basehttp "GET /admin/auth_app/customuser/2/change/ HTTP/1.1" 200 24222
+INFO 2025-09-05 13:57:08,662 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:57:14,328 basehttp "POST /admin/auth_app/customuser/2/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:57:14,357 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12042
+INFO 2025-09-05 13:57:14,431 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:57:15,853 basehttp "GET /admin/auth_app/customuser/1/change/ HTTP/1.1" 200 24194
+INFO 2025-09-05 13:57:15,891 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 13:57:17,949 basehttp "POST /admin/auth_app/customuser/1/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 13:57:17,977 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12039
+INFO 2025-09-05 13:57:18,050 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 14:12:52,167 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 14:12:52,707 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 14:13:11,657 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 14:13:40,362 serializers New user created: soni, Email: soni@mailinator.com, Phone: None
+INFO 2025-09-05 14:13:40,364 basehttp "POST /api/register/ HTTP/1.1" 201 76
+INFO 2025-09-05 14:13:55,844 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12114
+INFO 2025-09-05 14:13:55,876 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 14:13:57,232 basehttp "GET /admin/auth_app/customuser/8/change/ HTTP/1.1" 200 24189
+INFO 2025-09-05 14:13:57,267 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 14:14:01,266 basehttp "POST /admin/auth_app/customuser/8/change/ HTTP/1.1" 302 0
+INFO 2025-09-05 14:14:01,297 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12331
+INFO 2025-09-05 14:14:01,367 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-05 14:16:14,268 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/models.py changed, reloading.
+INFO 2025-09-05 14:16:14,873 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 14:19:43,630 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 14:19:44,200 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 14:19:47,573 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/permission.py changed, reloading.
+INFO 2025-09-05 14:19:48,115 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 14:20:04,927 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 14:20:05,523 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 14:20:07,901 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 14:20:08,443 autoreload Watching for file changes with StatReloader
+INFO 2025-09-05 14:20:40,790 autoreload /home/cis/Desktop/python/rest/authentication/myproject/auth_app/views.py changed, reloading.
+INFO 2025-09-05 14:20:41,306 autoreload Watching for file changes with StatReloader
+INFO 2025-09-08 08:00:59,628 autoreload Watching for file changes with StatReloader
+INFO 2025-09-08 08:02:55,735 basehttp "POST /api/login/ HTTP/1.1" 200 489
+INFO 2025-09-08 08:03:41,221 basehttp "GET /api/tasks/completed_tasks/ HTTP/1.1" 200 52
+INFO 2025-09-08 08:04:05,863 basehttp "GET /api/tasks/ HTTP/1.1" 200 1299
+ERROR 2025-09-08 08:04:38,522 log Internal Server Error: /api/tasks/4
+Traceback (most recent call last):
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/utils/deprecation.py", line 122, in __call__
+    response = self.process_response(request, response)
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/middleware/common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+  File "/home/cis/Desktop/python/rest/authentication/venv/lib/python3.10/site-packages/django/middleware/common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via PATCH, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining PATCH data. Change your form to point to 127.0.0.1:8000/api/tasks/4/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2025-09-08 08:04:38,524 basehttp "PATCH /api/tasks/4 HTTP/1.1" 500 73207
+WARNING 2025-09-08 08:04:52,613 log Bad Request: /api/tasks/4/
+WARNING 2025-09-08 08:04:52,613 basehttp "PATCH /api/tasks/4/ HTTP/1.1" 400 49
+INFO 2025-09-08 08:05:05,981 basehttp "PATCH /api/tasks/4/ HTTP/1.1" 200 316
+INFO 2025-09-08 08:05:16,339 basehttp "GET /api/tasks/completed_tasks/ HTTP/1.1" 200 368
+WARNING 2025-09-08 08:06:58,408 log Not Found: /api/tags/
+WARNING 2025-09-08 08:06:58,409 basehttp "GET /api/tags/ HTTP/1.1" 404 8682
+WARNING 2025-09-08 08:07:15,639 log Not Found: /api/tags/
+WARNING 2025-09-08 08:07:15,640 basehttp "GET /api/tags/ HTTP/1.1" 404 8682
+INFO 2025-09-08 08:36:21,726 basehttp "GET /admin/auth_app/customuser/ HTTP/1.1" 200 12114
+INFO 2025-09-08 08:36:21,762 basehttp "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,781 basehttp "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,783 basehttp "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,783 basehttp "GET /static/admin/css/changelists.css HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,788 basehttp "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,789 basehttp "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,790 basehttp "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,791 basehttp "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,792 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-08 08:36:21,799 basehttp "GET /static/admin/js/core.js HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,800 basehttp "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,807 basehttp "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,836 basehttp "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,837 basehttp "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,838 basehttp "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,888 basehttp "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,892 basehttp "GET /static/admin/js/filters.js HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,908 basehttp "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2025-09-08 08:36:21,912 basehttp "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 304 0
+WARNING 2025-09-08 08:36:21,984 log Not Found: /favicon.ico
+WARNING 2025-09-08 08:36:21,985 basehttp "GET /favicon.ico HTTP/1.1" 404 2527
